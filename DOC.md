@@ -2,19 +2,18 @@
 
 ## 1. Thông tin dự án
 
-  Hạng mục               Thông tin
-  ---------------------- -----------------------------------------------------
-  Tên dự án              TOUR DESK -- Hệ thống điều hành và đặt tour du lịch
-  Sinh viên              Võ Kim Trúc
-  Lớp                    CĐ-CNTT18A
-  MSSV                   CDCNTT18A31
-  GitHub                 [VoKimTruc-109](https://github.com/VoKimTruc-109)
-  Môi trường lập trình   Visual Studio Code và Expo Snack
-  Backend                Node.js, Express.js
-  Website                HTML, CSS, JavaScript, Pug
-  Ứng dụng Android       React Native, Expo
-  Cơ sở dữ liệu          MongoDB
-  Giao tiếp              RESTful API, JSON
+  Tên dự án:             TOUR DESK -- Hệ thống điều hành và đặt tour du lịch
+  
+  Sinh viên:             Võ Kim Trúc
+  Lớp:                   CĐ-CNTT18A
+  MSSV:                  CDCNTT18A31
+  GitHub:                [VoKimTruc-109](https://github.com/VoKimTruc-109)
+  Môi trường lập trình:  Visual Studio Code và Expo Snack
+  Backend:               Node.js, Express.js
+  Website:               HTML, CSS, JavaScript, Pug
+  Ứng dụng Android:      React Native, Expo
+  Cơ sở dữ liệu:         MongoDB
+  Giao tiếp:             RESTful API, JSON
 
 ## 2. Mô tả bài toán
 
